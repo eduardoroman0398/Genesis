@@ -1,0 +1,19 @@
+{
+  "language": {
+    "feature": "es"
+  },
+  "bindingCulture": {
+    "name": "es"
+  },
+  "trace": {
+    "traceSuccessfulSteps": true,
+    "traceTimings": true,
+    "minTracedDuration": "0:0:0.1",
+    "stepDefinitionSkeletonStyle": "RegexAttribute"
+  },
+  "stepAssemblies": [
+    {
+      "assembly": "GenesisWebAutomation"
+    }
+  ]
+}
